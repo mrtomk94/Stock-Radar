@@ -1,0 +1,33 @@
+2026-12-18 16:52:25,780 INFO downloading 505 tickers
+2026-12-18 16:53:30,662 INFO fundamentals: 120 refreshed, 502 on file, 0 still missing
+2026-12-18 16:53:34,090 WARNING daily FSLR failed: cannot convert float NaN to integer
+2026-12-18 16:53:34,090 INFO daily plays: 7 setups, 1 with a liquid contract
+2026-12-18 16:53:35,084 WARNING LEAP MPC failed: cannot convert float NaN to integer
+2026-12-18 16:53:35,145 WARNING LEAP MPC failed: cannot convert float NaN to integer
+2026-12-18 16:53:38,413 WARNING LEAP MU failed: cannot convert float NaN to integer
+2026-12-18 16:53:39,531 WARNING LEAP LLY failed: cannot convert float NaN to integer
+2026-12-18 16:53:39,594 WARNING LEAP LLY failed: cannot convert float NaN to integer
+2026-12-18 16:53:40,197 WARNING LEAP AAPL failed: cannot convert float NaN to integer
+2026-12-18 16:53:40,258 WARNING LEAP AAPL failed: cannot convert float NaN to integer
+2026-12-18 16:53:41,228 WARNING LEAP GOOGL failed: cannot convert float NaN to integer
+2026-12-18 16:53:41,292 WARNING LEAP GOOGL failed: cannot convert float NaN to integer
+2026-12-18 16:53:41,493 WARNING LEAP META failed: cannot convert float NaN to integer
+2026-12-18 16:53:41,562 WARNING LEAP META failed: cannot convert float NaN to integer
+2026-12-18 16:53:41,752 WARNING LEAP TSLA failed: cannot convert float NaN to integer
+2026-12-18 16:53:41,819 WARNING LEAP TSLA failed: cannot convert float NaN to integer
+2026-12-18 16:53:42,589 INFO day 2026-12-18: 499 ranked, 1 plays, 39 LEAP ideas, 0 LEAPs opened, 1 ideas closed, portfolio 8574 vs SPY 9451
+2026-12-18 16:53:42,594 ERROR run failed:
+Traceback (most recent call last):
+  File "/home/runner/work/Stock-Radar/Stock-Radar/radar.py", line 162, in <module>
+    sys.exit(run_once())
+             ^^^^^^^^^^
+  File "/home/runner/work/Stock-Radar/Stock-Radar/radar.py", line 150, in run_once
+    report.build(con, cfg, rad, px, plays, lp, day)
+  File "/home/runner/work/Stock-Radar/Stock-Radar/report.py", line 171, in build
+    port_html = line_chart([(d, v, b) for d, v, b in pr], ("Radar Top 10", bench)) if pr else ""
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Stock-Radar/Stock-Radar/report.py", line 82, in line_chart
+    lo, hi = min(vals), max(vals)
+             ^^^^^^^^^
+TypeError: '<' not supported between instances of 'NoneType' and 'float'
+
